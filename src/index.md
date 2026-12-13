@@ -11,7 +11,7 @@ picture: img/square.jpeg
 picture-round: true
 side-by-side: true
 disable-dark-mode: true
-pronouns: they/them, she/her
+# pronouns: they/them, she/her
 og-picture: https://julayleathermanbrooks.github.io/website/img/square.jpeg
 orcid: 0009-0005-5957-6981
 # dblp: https://dblp.org/
@@ -70,7 +70,7 @@ This is a near-final draft: it still remains to meet university formatting requi
 
 # Education
 
-- 01/2024 - 06/2027: Computer Science, MS, Portland State University
+- 01/2024 - 03/2027: Computer Science, MS, Portland State University
 - 08/2015 - 05/2016: Linguistics, no degree awarded, University of California, Berkeley
 - 09/1995 - 05/2002: Music, BA, Sarah Lawrence College
 
